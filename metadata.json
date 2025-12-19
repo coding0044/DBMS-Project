@@ -1,0 +1,5 @@
+{
+  "name": "BookWords",
+  "description": "A comprehensive book management system featuring a modern storefront for users and a powerful CRUD dashboard for administrators, built with React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": []
+}
