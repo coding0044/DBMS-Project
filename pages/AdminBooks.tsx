@@ -1,7 +1,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Edit2, Trash2, Eye, X, Loader2, AlertCircle } from 'lucide-react';
+import { Plus, Search, Edit2, Trash2, Eye, X, Loader2, AlertCircle, ChevronLeft } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import Sidebar from '../components/Sidebar';
 import { api } from '../services/mockApi';
 import { Book } from '../types';
@@ -71,6 +72,10 @@ const AdminBooks: React.FC = () => {
       <main className="flex-1 ml-64 p-8">
         <header className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
           <div>
+            <div className="flex items-center space-x-2 text-indigo-600 mb-2">
+              <ChevronLeft className="h-4 w-4" />
+              <Link to="/admin/dashboard" className="text-sm font-bold hover:underline">Back to Dashboard</Link>
+            </div>
             <h1 className="text-3xl font-black text-gray-900">Manage Books</h1>
             <p className="text-gray-500 font-medium">Add, edit, and track your library collection.</p>
           </div>

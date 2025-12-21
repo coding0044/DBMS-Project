@@ -75,9 +75,9 @@ export const api = {
 
   // Auth
   login: async (email: string, pass: string): Promise<User> => {
-    // Mock admin check
-    if (email === 'admin@bookwords.app' && pass === 'password') {
-      const user: User = { id: 'admin1', name: 'Admin User', email, role: 'admin' };
+    // Updated admin credentials as requested
+    if (email === 'faraz.maju@gmail.com' && pass === 'Ghanghro2024') {
+      const user: User = { id: 'admin1', name: 'Faraz Admin', email, role: 'admin' };
       setToStorage(STORAGE_KEYS.USER, user);
       return user;
     }

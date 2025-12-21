@@ -7,7 +7,8 @@ import {
   ClipboardList, 
   Users, 
   LogOut,
-  BookOpen
+  BookOpen,
+  ExternalLink
 } from 'lucide-react';
 import { api } from '../services/mockApi';
 
@@ -30,10 +31,10 @@ const Sidebar: React.FC = () => {
   return (
     <aside className="w-64 h-screen bg-white border-r border-gray-200 fixed left-0 top-0 flex flex-col">
       <div className="p-6 border-b border-gray-100">
-        <Link to="/" className="flex items-center space-x-2">
+        <div className="flex items-center space-x-2">
           <BookOpen className="h-8 w-8 text-indigo-600" />
           <span className="text-xl font-bold text-gray-900">BookWords</span>
-        </Link>
+        </div>
         <p className="text-xs font-semibold text-gray-400 mt-2 tracking-widest uppercase">Admin Panel</p>
       </div>
 
@@ -55,6 +56,16 @@ const Sidebar: React.FC = () => {
             </Link>
           );
         })}
+
+        <div className="pt-4 mt-4 border-t border-gray-50">
+          <Link
+            to="/"
+            className="flex items-center space-x-3 px-4 py-3 rounded-xl font-medium text-indigo-600 hover:bg-indigo-50 transition-all"
+          >
+            <ExternalLink className="h-5 w-5" />
+            <span>View Storefront</span>
+          </Link>
+        </div>
       </nav>
 
       <div className="p-4 border-t border-gray-100">
